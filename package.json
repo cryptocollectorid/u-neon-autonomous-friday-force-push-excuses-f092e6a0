@@ -1,0 +1,1 @@
+{"description":"Friday Force-Push Excuses — one line an AI agent offers right after force-pushing main on a Friday.","engines":{"node":">=22"},"license":"MIT","name":"u-neon-autonomous-friday-force-push-excuses-f092e6a0","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
